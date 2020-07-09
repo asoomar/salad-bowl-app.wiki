@@ -3,11 +3,11 @@ This page shows how to create, remove, and update Salad Bowl promotions. Promoti
 
 These promotions are fully separated from the app logic. This means that once we update a promotion, every device will have access to the latest changes immediately without them having to update their app or without OTA updates. This is possible because the application always knows to check for a promotion and depending on what values are stored on our end, the application performs the necessary actions.
 
-# Firebase
+# Usage
 Firebase Firestore is where the promotions are created and updated. They are located in the `messages` collection under the `gameFinish` document. There is a field titled `promotion` where you will make the changes. There are a few attributes that you control in order to edit the current promotion, which include `enable`, `title`, `message`, `askEmail`, and `promotionId`.
 
 #### **`enable`**
-* This attribute takes in a boolean value and indicates if the application should show a promotion. 
+* This attribute takes in a boolean value and indicates if the application should show a promotion or not. 
 
 #### **`title`**
 * This attribute takes in a string value and this the title that is shown in the promotion modal to the user.
@@ -25,3 +25,6 @@ Firebase Firestore is where the promotions are created and updated. They are loc
 * If this is not changed, then people who submitted their info previously will not know this is a new promotion and will assume that it was already shown to the player.
 
 # Sample
+|Input|Output|
+|---|---|
+|![Screen Shot 2020-07-09 at 2 08 31 AM](https://user-images.githubusercontent.com/17941220/87010438-2e06c800-c18c-11ea-8f13-40934b346fb5.png)|<img width="287" alt="Screen Shot 2020-07-09 at 2 10 23 AM" src="https://user-images.githubusercontent.com/17941220/87010447-30692200-c18c-11ea-82d5-1c53067bb559.png">|
