@@ -2,6 +2,7 @@ Welcome to the Salad Bowl Game wiki!
     
 Here are some wiki pages to get you started:    
 * [Promotions](Promotions)
+* [Nyx CLI](Nyx CLI)
 
 **Releases**
 * [App Store](https://apps.apple.com/us/app/salad-bowl-party-game/id1513103446)
